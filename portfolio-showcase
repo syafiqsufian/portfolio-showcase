@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Syafiq | IT infrastructure portfolio</title>
+<meta name="claude:search" content="A one-page portfolio and resume for Syafiq, an IT professional working in networks and systems. Visitors read about selected projects, work history and skills. Clean design with an animated network-node background in indigo and teal.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6ff;--ink:#0b1533;--soft:#465478;--card:rgba(255,255,255,.82);--line:#cdd7f2;--a:#3346e0;--b:#00796f;--on:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070d24;--ink:#eef2ff;--soft:#a8b4d8;--card:rgba(18,28,62,.8);--line:#2a3a75;--a:#8b9bff;--b:#3ce0c8;--on:#070d24;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#070d24;--ink:#eef2ff;--soft:#a8b4d8;--card:rgba(18,28,62,.8);--line:#2a3a75;--a:#8b9bff;--b:#3ce0c8;--on:#070d24;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4rem)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+main,header,footer{max-width:60rem;margin:auto;padding:0 1.25rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:.25rem;margin:0 auto;padding:.6rem;background:var(--bg);border-bottom:1px solid var(--line)}
+nav a{color:var(--ink);text-decoration:none;padding:.35rem .8rem;border-radius:99px}
+nav a:hover{background:var(--a);color:var(--on)}
+a{color:var(--a)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(2.6rem,8vw,5.2rem);letter-spacing:-.02em;margin:0 0 1.25rem;background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:2rem;margin:5rem 0 1.5rem}
+h3{font-size:1.15rem}
+p{margin:.4rem 0;max-width:42rem}
+header{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-top:3rem;padding-bottom:3rem}
+.soft{color:var(--soft)}
+header .soft{font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btns a{padding:.75rem 1.4rem;border-radius:99px;border:2px solid var(--a);text-decoration:none;font-weight:600}
+.btns a:first-child{background:var(--a);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.item,li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.25rem}
+.item{border-top:4px solid var(--a);transition:transform .2s,border-color .2s}
+.item:hover{transform:translateY(-4px);border-top-color:var(--b)}
+ol{list-style:none;margin:0;padding:0 0 0 1.75rem;border-left:2px solid var(--a)}
+li{position:relative;margin-bottom:1rem}
+li::before{content:"";position:absolute;left:-2.3rem;top:1.5rem;width:12px;height:12px;border-radius:50%;background:var(--b);box-shadow:0 0 0 5px var(--bg),0 0 14px 5px var(--b)}
+footer{padding-top:4rem;padding-bottom:3rem}
+a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.item{transition:none}}
+@media print{:root{--bg:#fff!important;--ink:#000!important;--soft:#333!important;--card:#fff!important;--a:#1d2f99!important}nav,#net,.btns{display:none}header{min-height:0}h1{background:none;color:#000;font-size:2.4rem}h2{margin-top:1.5rem}.item,li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+  <nav><a href="#work">Projects</a><a href="#resume">Resume</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+  <h1>I’m Syafiq. I keep networks and systems running.</h1>
+  <p class="soft">Muhammad Syafiq bin Mohd Sufian, IT Executive at WEO Optronics, based in Melaka. I work on enterprise infrastructure, system administration, network operations and technical projects in manufacturing and corporate environments.</p>
+  <div class="btns"><a href="#work">View my projects</a><a href="#contact">Contact me</a></div>
+</header>
+<main>
+  <section id="work">
+    <h2>Selected projects</h2>
+    <div class="grid">
+      <div class="item"><h3>Network infrastructure upgrade</h3><p>Coordinated VLAN segmentation, wireless deployment and network enhancements.</p></div>
+      <div class="item"><h3>Firewall and network security</h3><p>Assisted with firewall policy configuration and security improvements.</p></div>
+      <div class="item"><h3>Wireless deployment</h3><p>Supported access point rollout and SSID and VLAN integration.</p></div>
+      <div class="item"><h3>Multi-site IT support</h3><p>Provided infrastructure support across multiple departments and environments.</p></div>
+    </div>
+  </section>
+  <section id="resume">
+    <h2>Work experience</h2>
+    <ol>
+      <li><h3>IT Executive, WEO Optronics Sdn Bhd</h3><p class="soft">December 2026 to present</p><p>Manage Windows servers, switches, wireless, firewalls and virtualisation. Give Level 2 and 3 support, administer Active Directory, DHCP, DNS and VLANs, and lead upgrade projects with vendors and departments.</p></li>
+      <li><h3>System Engineer / IT Infrastructure and Project Coordinator, EP Manufacturing Berhad</h3><p class="soft">August 2024 to November 2026</p><p>Managed Windows servers, switches, wireless, firewalls and virtualisation. Gave Level 2 and 3 support, administered Active Directory, DHCP, DNS and VLANs, and led upgrade projects with vendors and departments.</p></li>
+      <li><h3>IT Support, Spring Art Industries Sdn Bhd</h3><p class="soft">April 2024 to July 2024</p><p>Maintained servers, network devices, ERP systems and end-user support, and helped with deployments and network upgrades.</p></li>
+      <li><h3>System Engineer, I-Xeon Technologies Sdn Bhd</h3><p class="soft">August 2022 to July 2023</p><p>Supported client servers, networks and virtualisation, with Level 2 and 3 troubleshooting and root cause analysis.</p></li>
+      <li><h3>IT Administrator, Deutsche Technoplast Melaka Sdn Bhd</h3><p class="soft">August 2018 to December 2019</p><p>Administered Windows Server, Active Directory, ERP-related systems and networks, and coordinated hardware upgrades.</p></li>
+    </ol>
+    <h2>Education and certificates</h2>
+    <p>Diploma in Computer Science (Information Technology), International College of Yayasan Melaka, 2015</p>
+    <p>CompTIA Network+</p>
+    <p>Qualified Technician (MBOT)</p>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="item"><h3>Infrastructure</h3><p>Windows Server, Active Directory, DHCP, DNS, Group Policy, Hyper-V, VMware vSphere</p></div>
+      <div class="item"><h3>Operations</h3><p>Project and vendor coordination, technical documentation, change management</p></div>
+      <div class="item"><h3>Networking and security</h3><p>LAN/WAN, VLAN, VPN, routing and switching, FortiGate, wireless</p></div>
+      <div class="item"><h3>Languages</h3><p>Malay, English</p></div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:syafiqsufian93@yahoo.com">syafiqsufian93@yahoo.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/syafiqsufian93">linkedin.com/in/syafiqsufian93</a></p>
+  </section>
+</main>
+<footer class="soft">Syafiq, 2026</footer>
+<script>
+(()=>{const c=document.getElementById('net'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let w,h,n=[];
+function size(){const r=devicePixelRatio||1;w=innerWidth;h=innerHeight;c.width=w*r;c.height=h*r;x.setTransform(r,0,0,r,0,0);n=Array.from({length:Math.min(70,w*h/16000|0)},()=>({x:Math.random()*w,y:Math.random()*h,u:(Math.random()-.5)*.3,v:(Math.random()-.5)*.3}))}
+function draw(t){const s=getComputedStyle(document.documentElement),a=s.getPropertyValue('--a'),b=s.getPropertyValue('--b');x.clearRect(0,0,w,h);
+n.forEach((p,i)=>{if(!still){p.x+=p.u;p.y+=p.v;if(p.x<0||p.x>w)p.u*=-1;if(p.y<0||p.y>h)p.v*=-1}
+for(let j=i+1;j<n.length;j++){const q=n[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<140){x.globalAlpha=.35*(1-d/140);x.strokeStyle=a;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();
+if((i+j)%11==0){const k=(t/1800+i*.13)%1;x.globalAlpha=.9;x.fillStyle=b;x.fillRect(p.x+(q.x-p.x)*k-2,p.y+(q.y-p.y)*k-2,4,4)}}}
+x.globalAlpha=.6;x.fillStyle=a;x.beginPath();x.arc(p.x,p.y,2.5,0,7);x.fill()});
+if(!still)requestAnimationFrame(draw)}
+addEventListener('resize',()=>{size();if(still)draw(0)});size();draw(0)})();
+</script>
+</body>
+</html>
